@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Вход — Портфолио студента{% endblock %}
+{% block content %}
+<section class="login-page">
+  <div class="login-heading">
+    <h1>Портфолио студента</h1>
+    <p>Войдите в свою учётную запись</p>
+  </div>
+  <section class="login-card">
+    <h2>Вход</h2>
+    <form method="post" class="login-form">
+      <label for="username">Логин</label>
+      <input id="username" name="username" type="text" autocomplete="username" required>
+      <label for="password">Пароль</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <button class="primary-button" type="submit">Войти</button>
+    </form>
+  </section>
+</section>
+{% endblock %}

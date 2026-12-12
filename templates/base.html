@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Портфолио студента{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="{{ url_for('login') }}">
+            <span>Портфолио студента</span>
+        </a>
+        {% if session.get('username') %}
+        <form action="{{ url_for('logout') }}" method="post">
+            <button class="logout-button" type="submit">Выйти <span aria-hidden="true">↗</span></button>
+        </form>
+        {% endif %}
+    </header>
+
+    <main class="main">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+        {% block content %}{% endblock %}
+    </main>
+    <footer class="footer">Портфолио студента</footer>
+</body>
+</html>

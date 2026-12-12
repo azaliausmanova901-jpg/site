@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "username": "student",
+    "title": "Основы веб-разработки",
+    "description": "Сертификат о прохождении курса по основам веб-разработки. Изучены HTML, CSS и JavaScript.",
+    "file": "",
+    "status": "На проверке",
+    "created_at": "2026-12-12",
+    "organization": "Coursera",
+    "date": "2025-05-15"
+  },
+  {
+    "id": 2,
+    "username": "student",
+    "title": "Python для начинающих",
+    "description": "Изучение основ языка Python, переменных, функций, циклов, условий и базовых структур данных.",
+    "file": "",
+    "status": "Подтверждён",
+    "created_at": "2026-12-12",
+    "organization": "Stepik",
+    "date": "2026-08-20",
+    "reviewed_at": "2026-12-12T19:14:15",
+    "reviewed_by": "admin",
+    "comment": "Отлично"
+  },
+  {
+    "id": 3,
+    "username": "student",
+    "title": "Основы баз данных",
+    "description": "Изучение основ реляционных баз данных, SQL-запросов и работы с SQLite.",
+    "file": "",
+    "status": "Отклонён",
+    "created_at": "2026-12-12",
+    "organization": "Stepik",
+    "date": "2026-02-12",
+    "reviewed_at": "2026-12-12T19:14:23",
+    "reviewed_by": "admin",
+    "comment": "Фейковый"
+  }
+]

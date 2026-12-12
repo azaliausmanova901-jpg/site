@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Мой профиль — Портфолио студента{% endblock %}
+{% block content %}
+<div class="profile-heading">
+    <div>
+        <h1>Мой профиль</h1>
+    </div>
+    <span class="role-label">{{ role_name }}</span>
+</div>
+
+<section class="profile-card">
+    <div class="profile-title">
+        <h2>{{ profile.full_name }}</h2>
+        <span>{{ role_name }}</span>
+    </div>
+
+    <div class="details">
+        <div class="detail">
+            <span class="detail-label">ФИО</span>
+            <strong>{{ profile.full_name }}</strong>
+        </div>
+        <div class="detail">
+            <span class="detail-label">Группа</span>
+            <strong>{{ profile.group }}</strong>
+        </div>
+        <div class="detail full">
+            <span class="detail-label">Специальность / должность</span>
+            <strong>{{ profile.specialty }}</strong>
+        </div>
+        <div class="detail">
+            <span class="detail-label">Электронная почта</span>
+            <strong>{{ profile.email }}</strong>
+        </div>
+        <div class="detail">
+            <span class="detail-label">Контактный телефон</span>
+            <strong>{{ profile.phone }}</strong>
+        </div>
+    </div>
+</section>
+
+{% if role == "student" %}<div class="profile-actions"><a class="primary-button link-button" href="{{ url_for('portfolio.index') }}">Открыть моё портфолио</a></div>{% elif role in ["curator", "admin"] %}<div class="profile-actions"><a class="primary-button link-button" href="{{ url_for('verification.queue') }}">Проверка материалов</a></div>{% endif %}
+
+{% endblock %}
